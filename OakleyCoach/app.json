@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Oakley Coach",
+    "slug": "oakley-coach",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.oakleycoach.mobile",
+      "permissions": ["RECORD_AUDIO", "BLUETOOTH", "BLUETOOTH_CONNECT"]
+    }
+  }
+}

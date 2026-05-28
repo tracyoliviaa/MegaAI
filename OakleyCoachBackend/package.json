@@ -1,0 +1,26 @@
+{
+  "name": "oakley-coach-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/routes/auth.js && node --check src/routes/coach.js && node --check src/routes/knowledge.js && node --check src/services/coach.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "bcryptjs": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest",
+    "multer": "latest",
+    "openai": "latest",
+    "pg": "latest",
+    "stripe": "latest",
+    "zod": "latest"
+  }
+}

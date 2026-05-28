@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="2Key AI Studio combines multiple AI providers, research, voice commands, summaries, and writing workflows in one cinematic desktop-grade interface."
+    />
+    <title>2Key AI Studio</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="2Key AI Studio home">
+          <span class="brand-mark" data-icon="command"></span>
+          2Key Studio
+        </a>
+        <div class="nav-links" aria-label="Sections">
+          <a href="#workspace">Workspace</a>
+          <a href="#systems">Systems</a>
+          <a href="#status">Status</a>
+        </div>
+        <button class="icon-button" aria-label="Open settings" data-icon="settings"></button>
+      </nav>
+
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span data-icon="sparkles"></span>
+            Desktop AI command layer
+          </div>
+          <h1>One cinematic workspace for every AI provider.</h1>
+          <p>
+            2Key turns Claude, OpenAI, Gemini, local context, research, writing, and voice
+            commands into a single high-speed operating system for knowledge work.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#workspace">
+              Launch workspace
+              <span data-icon="arrow"></span>
+            </a>
+            <button class="secondary-action" data-action="run">
+              <span data-icon="play"></span>
+              Run demo
+            </button>
+          </div>
+        </div>
+
+        <div class="cinema-panel" aria-label="AI workspace preview">
+          <div class="panel-glow"></div>
+          <div class="window-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <small>2Key Command</small>
+          </div>
+          <div class="orbital-grid" data-provider-pills></div>
+          <div class="hero-command">
+            <span data-icon="search"></span>
+            <span data-command-prompt></span>
+            <kbd>AI</kbd>
+          </div>
+          <div class="signal-stack" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace" id="workspace">
+        <aside class="sidebar" aria-label="AI modes">
+          <div class="sidebar-header">
+            <span>Modes</span>
+            <button class="mini-button" aria-label="Create mode" data-icon="plus"></button>
+          </div>
+          <div class="mode-list" data-mode-list></div>
+        </aside>
+
+        <section class="command-center" aria-label="AI command center">
+          <div class="section-heading">
+            <span data-mode-kicker></span>
+            <h2 data-mode-title></h2>
+          </div>
+
+          <label class="composer-label" for="command-input">Command input</label>
+          <div class="composer">
+            <textarea id="command-input" rows="7"></textarea>
+            <div class="composer-footer">
+              <button class="voice-button" data-action="voice" aria-pressed="false">
+                <span data-icon="mic"></span>
+                <span data-voice-label>Voice</span>
+              </button>
+              <button class="run-button" data-action="run">
+                <span data-run-icon data-icon="zap"></span>
+                <span data-run-label>Run command</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="output-panel" aria-live="polite">
+            <div class="output-header">
+              <span>
+                <span data-icon="cpu"></span>
+                <span data-provider-output></span>
+              </span>
+              <small data-provider-latency></small>
+            </div>
+            <div data-output-body></div>
+          </div>
+        </section>
+
+        <aside class="right-rail" aria-label="Workspace intelligence">
+          <div class="rail-card">
+            <div class="rail-title">
+              <span data-icon="radio"></span>
+              Live providers
+            </div>
+            <div data-provider-rows></div>
+          </div>
+
+          <div class="rail-card" id="status">
+            <div class="rail-title">
+              <span data-icon="shield"></span>
+              System status
+            </div>
+            <div class="status-grid" data-status-grid></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="systems" id="systems">
+        <div class="section-heading">
+          <span>Product system</span>
+          <h2>A desktop-grade architecture hiding behind a simple command surface.</h2>
+        </div>
+        <div class="system-grid" data-system-grid></div>
+      </section>
+
+      <section class="activity-strip" aria-label="Recent AI work">
+        <div class="section-heading">
+          <span>Momentum</span>
+          <h2>Every interaction becomes context for the next one.</h2>
+        </div>
+        <div class="activity-list" data-activity-list></div>
+      </section>
+
+      <footer class="footer">
+        <span>
+          <span data-icon="moon"></span>
+          Dark-first, desktop-ready AI studio
+        </span>
+        <button class="secondary-action">
+          <span data-icon="download"></span>
+          Prepare desktop build
+        </button>
+      </footer>
+    </main>
+
+    <script defer src="src/app.js"></script>
+  </body>
+</html>
